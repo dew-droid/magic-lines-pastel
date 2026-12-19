@@ -1,0 +1,20 @@
+{
+  "id": "./",
+  "name": "Magic Lines Pastel",
+  "short_name": "Magic Lines",
+  "description": "Classic Color Lines puzzle game in pastel colors.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#F5F0F7",
+  "theme_color": "#F5F0F7",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
