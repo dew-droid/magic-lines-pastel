@@ -1,14 +1,14 @@
 {
   "id": "./",
-  "name": "Magic Lines Pastel",
+  "name": "Magic Lines – Light Compact Edition",
   "short_name": "Magic Lines",
-  "description": "Classic Color Lines puzzle game in pastel colors.",
+  "description": "Magic Lines 9x9 sports-ball puzzle game.",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
-  "orientation": "portrait",
-  "background_color": "#F5F0F7",
-  "theme_color": "#F5F0F7",
+  "orientation": "any",
+  "background_color": "#eef1f5",
+  "theme_color": "#eef1f5",
   "icons": [
     {
       "src": "./icon.svg",
